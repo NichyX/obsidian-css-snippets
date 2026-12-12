@@ -1,0 +1,12 @@
+/* Full width */
+.full-width .markdown-preview-sizer,
+.full-width .cm-contentContainer {
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+/* Standard width */
+.standard-page .markdown-preview-sizer {
+    max-width: 900px;
+    margin-inline: auto;
+}

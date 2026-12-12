@@ -1,0 +1,7 @@
+/* Freccia sui link interni */
+.markdown-preview-view .internal-link::after,
+.markdown-source-view.mod-cm6 .cm-hmd-internal-link::after {
+    content: " ↗";
+    font-size: 0.8em;
+    opacity: 0.65;
+}

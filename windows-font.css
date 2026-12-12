@@ -1,0 +1,147 @@
+/* ========================================
+   OBSIDIAN - SEGOE UI VARIABLE
+   ======================================== */
+
+body {
+  --font-interface: "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+  --font-text: "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+  --font-heading: "Segoe UI Variable Display", "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+
+  --font-default: "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+  --font-monospace: Consolas, monospace;
+}
+
+/* TESTO GENERALE */
+body,
+.workspace,
+.workspace-leaf,
+.view-content,
+.markdown-preview-view,
+.markdown-source-view,
+.cm-editor,
+.cm-content,
+.inline-title,
+.cm-line {
+  font-family: var(--font-text) !important;
+}
+
+/* PARAGRAFI E TESTO NORMALE */
+.markdown-preview-view p,
+.markdown-preview-view li,
+.markdown-preview-view blockquote,
+.markdown-preview-view td,
+.markdown-preview-view th,
+.markdown-preview-view figcaption,
+.markdown-source-view .cm-content,
+.markdown-source-view .cm-line {
+  font-family: var(--font-text) !important;
+}
+
+/* TITOLI */
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6,
+.markdown-source-view .cm-header {
+  font-family: var(--font-heading) !important;
+}
+
+/* INTERFACCIA */
+.workspace,
+.workspace-tab-header,
+.nav-file-title,
+.nav-folder-title,
+.status-bar,
+.modal,
+.menu,
+.suggestion-container,
+.prompt,
+input,
+textarea,
+button {
+  /* font-family: var(--font-interface) !important; */
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  letter-spacing: -0.006em;
+}
+
+/* ELEMENTI SPECIALI */
+.markdown-preview-view strong,
+.markdown-preview-view em,
+.markdown-preview-view mark,
+.markdown-preview-view a,
+.markdown-preview-view span,
+.cm-content {
+  font-family: var(--font-text) !important;
+}
+
+/* CODICE: MANTIENI FONT MONOSPACE */
+.markdown-preview-view code,
+.markdown-preview-view pre,
+.markdown-source-view .cm-inline-code,
+.markdown-source-view .cm-line .cm-hmd-codeblock {
+  font-family: var(--font-monospace) !important;
+}
+
+.iconic-title-wrapper {
+  --font-text: "Segoe UI Variable", "Segoe UI", Arial, sans-serif!important;
+}
+
+.el-p {
+  --font-text: "Segoe UI Variable", "Segoe UI", Arial, sans-serif!important;
+}
+
+.el-p p code {
+    font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace !important;
+    line-height: normal !important;
+    background: #ffffff0e !important;
+    color: #cf5148 !important;
+    border-radius: 4px !important;
+    font-size: 85% !important;
+    padding: 0.2em 0.4em !important;
+    position: relative !important;
+    bottom: 0.065em !important;
+    font-weight: 600 !important;
+}
+
+.el-pre {
+  /**/
+  --font-text: "Segoe UI Variable", "Segoe UI", Arial, sans-serif!important;
+}
+
+.el-ul {
+  --font-text: "Segoe UI Variable", "Segoe UI", Arial, sans-serif!important;
+}
+
+.callout-content p {
+  font-family: var(--font-text) !important;
+}
+
+.cm-inline-code {
+    font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace !important;
+    line-height: normal !important;
+    background: #ffffff0e !important;
+    color: #cf5148 !important;
+    border-radius: 4px !important;
+    font-size: 85% !important;
+    padding: 0.2em 0.4em !important;
+    position: relative !important;
+    bottom: 0.065em !important;
+    font-weight: 600 !important;
+}
+
+/*
+
+font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace!important;
+line-height: normal!important;
+background: #ffffff0e!important;
+color: #cf5148!important;
+border-radius: 4px!important;
+font-size: 85%!important;
+padding: 0.2em 0.4em!important;
+position: relative!important;
+bottom: 0.065em!important;
+font-weight: 600!important;
+
+*/
