@@ -118,6 +118,10 @@ button {
   font-family: var(--font-text) !important;
 }
 
+.table-cell-wrapper {
+  font-family: var(--font-text) !important;
+}
+
 .cm-inline-code {
     font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace !important;
     line-height: normal !important;
